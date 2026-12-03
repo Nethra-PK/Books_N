@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Novel Nook — discover your next favourite book.">
+  <title>Novel Nook | Find Your Next Favourite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Official Tailwind CSS Play CDN: no build step required -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A GOOD BOOK IS ALWAYS A GOOD IDEA <span>✦</span> Free delivery on orders over ₹999</div>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-icon">n</span> novel nook<span class="logo-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#books">Books</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+    <div class="header-actions"><button id="searchBtn" class="search-btn" aria-label="Search">⌕</button><a href="#books" class="cart-link">Bag <span id="cartCount">0</span></a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Stories worth<br>getting <em>lost in.</em></h1>
+        <p>From page-turning mysteries to heartwarming fiction, find the books that stay with you long after the final page.</p>
+        <a class="primary-btn" href="#books">EXPLORE BOOKS <span>↗</span></a>
+        <div class="hero-note"><span></span> Curated reads for curious minds.</div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="sun-shape"></div>
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1513001900722-370f803f498d?auto=format&fit=crop&w=1200&q=85" alt="A cosy reading nook with books">
+        <div class="floating-book"><small>THE WEEKEND READ</small><strong>Open a book.<br>Find a world.</strong><span>✦ ✦ ✦</span></div>
+        <div class="photo-label">SLOW MORNINGS & GOOD STORIES</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>♡</span><p><strong>Handpicked reads</strong><small>Stories you'll love</small></p></div>
+      <div><span>✧</span><p><strong>Great prices</strong><small>Books for every budget</small></p></div>
+      <div><span>↗</span><p><strong>Quick delivery</strong><small>From our shelf to yours</small></p></div>
+      <div><span>☼</span><p><strong>Readers first</strong><small>A little bookish joy</small></p></div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading reveal"><div><p class="eyebrow">BROWSE BY MOOD</p><h2>What are you<br>in the mood for?</h2></div><p>There's a story for every kind of day.</p></div>
+      <div class="category-grid">
+        <button class="category-card fiction" data-category="fiction"><span>01 / IMAGINE</span><strong>Fiction</strong><small>Worlds beyond your own ↗</small></button>
+        <button class="category-card romance" data-category="romance"><span>02 / FEEL</span><strong>Romance</strong><small>Stories from the heart ↗</small></button>
+        <button class="category-card mystery" data-category="mystery"><span>03 / DISCOVER</span><strong>Mystery</strong><small>Turn the next page ↗</small></button>
+        <button class="category-card selfhelp" data-category="selfhelp"><span>04 / GROW</span><strong>Self-help</strong><small>Little steps, big changes ↗</small></button>
+      </div>
+    </section>
+
+    <section class="section books-section" id="books">
+      <div class="section-heading reveal"><div><p class="eyebrow">THE BOOKSHELF</p><h2>Readers are loving.</h2></div><p>Pick your next favourite from our shelf.</p></div>
+      <div class="book-toolbar">
+        <div class="filters">
+          <button class="filter active" data-filter="all">All books</button>
+          <button class="filter" data-filter="fiction">Fiction</button>
+          <button class="filter" data-filter="romance">Romance</button>
+          <button class="filter" data-filter="mystery">Mystery</button>
+          <button class="filter" data-filter="selfhelp">Self-help</button>
+        </div>
+        <span id="resultCount">08 BOOKS</span>
+      </div>
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-category="fiction" data-title="The Midnight Library">
+          <div class="book-image"><span class="tag">POPULAR</span><button class="wish" aria-label="Add The Midnight Library to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg" alt="The Midnight Library book cover"></div>
+          <div class="book-info"><div><h3>The Midnight Library</h3><p>Matt Haig · Fiction</p></div><strong>₹399</strong></div><button class="add-btn" data-name="The Midnight Library">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="romance" data-title="It Ends with Us">
+          <div class="book-image"><button class="wish" aria-label="Add It Ends with Us to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9781501110368-L.jpg" alt="It Ends with Us book cover"></div>
+          <div class="book-info"><div><h3>It Ends with Us</h3><p>Colleen Hoover · Romance</p></div><strong>₹349</strong></div><button class="add-btn" data-name="It Ends with Us">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="mystery" data-title="The Silent Patient">
+          <div class="book-image"><span class="tag">PAGE-TURNER</span><button class="wish" aria-label="Add The Silent Patient to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg" alt="The Silent Patient book cover"></div>
+          <div class="book-info"><div><h3>The Silent Patient</h3><p>Alex Michaelides · Mystery</p></div><strong>₹379</strong></div><button class="add-btn" data-name="The Silent Patient">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="selfhelp" data-title="Atomic Habits">
+          <div class="book-image"><button class="wish" aria-label="Add Atomic Habits to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits book cover"></div>
+          <div class="book-info"><div><h3>Atomic Habits</h3><p>James Clear · Self-help</p></div><strong>₹449</strong></div><button class="add-btn" data-name="Atomic Habits">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="fiction" data-title="The Alchemist">
+          <div class="book-image"><button class="wish" aria-label="Add The Alchemist to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg" alt="The Alchemist book cover"></div>
+          <div class="book-info"><div><h3>The Alchemist</h3><p>Paulo Coelho · Fiction</p></div><strong>₹299</strong></div><button class="add-btn" data-name="The Alchemist">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="romance" data-title="The Love Hypothesis">
+          <div class="book-image"><button class="wish" aria-label="Add The Love Hypothesis to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780593336823-L.jpg" alt="The Love Hypothesis book cover"></div>
+          <div class="book-info"><div><h3>The Love Hypothesis</h3><p>Ali Hazelwood · Romance</p></div><strong>₹429</strong></div><button class="add-btn" data-name="The Love Hypothesis">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="mystery" data-title="And Then There Were None">
+          <div class="book-image"><button class="wish" aria-label="Add And Then There Were None to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780062073488-L.jpg" alt="And Then There Were None book cover"></div>
+          <div class="book-info"><div><h3>And Then There Were None</h3><p>Agatha Christie · Mystery</p></div><strong>₹319</strong></div><button class="add-btn" data-name="And Then There Were None">Add to bag <span>+</span></button>
+        </article>
+        <article class="book-card" data-category="selfhelp" data-title="The Psychology of Money">
+          <div class="book-image"><button class="wish" aria-label="Add The Psychology of Money to wishlist">♡</button><img src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg" alt="The Psychology of Money book cover"></div>
+          <div class="book-info"><div><h3>The Psychology of Money</h3><p>Morgan Housel · Self-help</p></div><strong>₹399</strong></div><button class="add-btn" data-name="The Psychology of Money">Add to bag <span>+</span></button>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No books found. Try another category or search.</p>
+    </section>
+
+    <section class="quote-section" id="about"><div class="quote-inner"><p class="eyebrow">A NOTE FOR READERS</p><h2>“A room without books<br>is like a life without <em>stories.</em>”</h2><p>Make a little space for the stories that make you feel, think and dream.</p><a href="#books" class="text-link">Find your next read ↗</a></div></section>
+    <section class="newsletter"><div><p class="eyebrow">THE NOOK LETTER</p><h2>Good books. Good news.</h2><p>Get new arrivals and reading inspiration in your inbox.</p></div><form id="newsletterForm"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required><button type="submit">SUBSCRIBE ↗</button><small id="newsletterMessage">No spam, just stories.</small></form></section>
+  </main>
+  <footer><a class="logo" href="#"><span class="logo-icon">n</span> novel nook<span class="logo-dot">.</span></a><p>For the love of reading.</p><div><a href="#books">Shop books</a><a href="#categories">Categories</a><a href="mailto:hello@novelnook.example">Contact</a></div><small>© 2026 Novel Nook. Demo bookstore — sample prices and availability.</small></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
